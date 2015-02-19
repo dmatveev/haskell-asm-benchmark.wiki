@@ -11,4 +11,4 @@ master    | 0.37s | 0.36s
 mtl       | 0.39s | 0.38s
 cps       | 0.39s | 0.36s
 contstuff | 0.42s | 0.38s
-nomonad           | 0.24s
+nomonad   |       | 0.24s
